@@ -1,0 +1,10 @@
+item,value
+Total records,160
+Training records,120
+Testing records,40
+Training customers,6
+Testing customers,2
+Split method,GroupShuffleSplit
+Test size,0.25
+Random state,42
+Encoder fitted on,Training data only

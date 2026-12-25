@@ -1,0 +1,4 @@
+test_case,expected_result,actual_result,status
+Normal dataset,[],[],PASSED
+Empty dataset,['Dataset is empty'],['Dataset is empty'],PASSED
+Invalid churn value,['Invalid churn value found'],['Invalid churn value found'],PASSED
